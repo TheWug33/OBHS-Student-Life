@@ -769,6 +769,7 @@ img{max-width:100%;display:block;}
  <button class="sn active" onclick="ssub(this,'s-overview')">Overview</button>
  <button class="sn" onclick="ssub(this,'s-clubs')">Clubs &amp; Activities</button>
  <button class="sn" onclick="ssub(this,'s-classes')">Class Pages</button>
+ <button class="sn" onclick="ssub(this,'s-afjrotc')">AFJROTC</button>
  <button class="sn" onclick="ssub(this,'s-collegecareer')">College &amp; Career</button>
  <button class="sn" onclick="ssub(this,'s-events')">Events &amp; Sign-Ups</button>
  <button class="sn" onclick="ssub(this,'s-service')">Community Service</button>
@@ -810,12 +811,12 @@ img{max-width:100%;display:block;}
  <div class="feat">
  <div class="fc" onclick="ssub(document.querySelector('#s-subnav .sn:nth-child(2)'),'s-clubs')"><div class="fc-ttl">Club Hub</div><div class="fc-dsc">Find your club, generate a flyer, or submit a new club for Student Life approval.</div><span class="fc-tag" style="background:rgba(91,63,192,0.25);color:#C7C9D1">70+ clubs</span></div>
 <div class="fc" onclick="ssub(document.querySelector('#s-subnav .sn:nth-child(3)'),'s-classes')"><div class="fc-ttl">Class Pages</div><div class="fc-dsc">News, events, and resources from your Class Advisors — Class of 2027, 2028, 2029 &amp; 2030.</div></div>
- <div class="fc" onclick="ssub(document.querySelector('#s-subnav .sn:nth-child(4)'),'s-collegecareer')"><div class="fc-ttl">College &amp; Career Corner</div><div class="fc-dsc">College visits, application help, scholarships, trade and military pathways — everything to help you plan what's next.</div></div>
- <div class="fc" onclick="ssub(document.querySelector('#s-subnav .sn:nth-child(5)'),'s-events')"><div class="fc-ttl">Event Sign-Ups</div><div class="fc-dsc">Register for school events, dances, and activities — no Main Office trip needed.</div><span class="fc-tag" style="background:rgba(255,255,255,0.08);color:#C7C9D1">New flow</span></div>
- <div class="fc" onclick="ssub(document.querySelector('#s-subnav .sn:nth-child(6)'),'s-service')" id="ov-service-card"><div class="fc-ttl">Community Service</div><div class="fc-dsc">What counts, ideas to get started, and real volunteer opportunities near you.</div><span class="fc-tag" style="background:rgba(91,63,192,0.25);color:#C7C9D1">Get Involved</span></div>
- <div class="fc" onclick="ssub(document.querySelector('#s-subnav .sn:nth-child(7)'),'s-botc')"><div class="fc-ttl">Battle of the Classes</div><div class="fc-dsc">Sign-ups reopen in spring 2027 — see how last year's event went and get ready to represent your class.</div><span class="fc-tag" style="background:rgba(199,201,209,0.15);color:var(--muted)">Sign-ups open spring 2027</span></div>
- <div class="fc" onclick="ssub(document.querySelector('#s-subnav .sn:nth-child(8)'),'s-spirit')" id="ov-spirit-card" style="display:none"><div class="fc-ttl">Spirit Wear</div><div class="fc-dsc">Online purchases coming soon — check back for OBHS Knights gear.</div><span class="fc-tag" style="background:rgba(199,201,209,0.15);color:var(--muted)">Coming soon</span></div>
- <div class="fc" onclick="ssub(document.querySelector('#s-subnav .sn:nth-child(9)'),'s-committees')" id="ov-committees-card" style="display:none"><div class="fc-ttl">Student Committees</div><div class="fc-dsc">Committee sign-ups are coming soon — check back for details.</div><span class="fc-tag" style="background:rgba(199,201,209,0.15);color:var(--muted)">Coming soon</span></div>
+ <div class="fc" onclick="ssub(document.querySelector('#s-subnav .sn:nth-child(5)'),'s-collegecareer')"><div class="fc-ttl">College &amp; Career Corner</div><div class="fc-dsc">College visits, application help, scholarships, trade and military pathways — everything to help you plan what's next.</div></div>
+ <div class="fc" onclick="ssub(document.querySelector('#s-subnav .sn:nth-child(6)'),'s-events')"><div class="fc-ttl">Event Sign-Ups</div><div class="fc-dsc">Register for school events, dances, and activities — no Main Office trip needed.</div><span class="fc-tag" style="background:rgba(255,255,255,0.08);color:#C7C9D1">New flow</span></div>
+ <div class="fc" onclick="ssub(document.querySelector('#s-subnav .sn:nth-child(7)'),'s-service')" id="ov-service-card"><div class="fc-ttl">Community Service</div><div class="fc-dsc">What counts, ideas to get started, and real volunteer opportunities near you.</div><span class="fc-tag" style="background:rgba(91,63,192,0.25);color:#C7C9D1">Get Involved</span></div>
+ <div class="fc" onclick="ssub(document.querySelector('#s-subnav .sn:nth-child(8)'),'s-botc')"><div class="fc-ttl">Battle of the Classes</div><div class="fc-dsc">Sign-ups reopen in spring 2027 — see how last year's event went and get ready to represent your class.</div><span class="fc-tag" style="background:rgba(199,201,209,0.15);color:var(--muted)">Sign-ups open spring 2027</span></div>
+ <div class="fc" onclick="ssub(document.querySelector('#s-subnav .sn:nth-child(9)'),'s-spirit')" id="ov-spirit-card" style="display:none"><div class="fc-ttl">Spirit Wear</div><div class="fc-dsc">Online purchases coming soon — check back for OBHS Knights gear.</div><span class="fc-tag" style="background:rgba(199,201,209,0.15);color:var(--muted)">Coming soon</span></div>
+ <div class="fc" onclick="ssub(document.querySelector('#s-subnav .sn:nth-child(10)'),'s-committees')" id="ov-committees-card" style="display:none"><div class="fc-ttl">Student Committees</div><div class="fc-dsc">Committee sign-ups are coming soon — check back for details.</div><span class="fc-tag" style="background:rgba(199,201,209,0.15);color:var(--muted)">Coming soon</span></div>
 <div class="fc" onclick="openFlyerSubmit()"><div class="fc-ttl">Submit a Flyer</div><div class="fc-dsc">Have your flyer featured on the homepage and TV displays.</div></div>
 <div class="fc" onclick="openBellSchedule()"><div class="fc-ttl">Bell Schedules</div><div class="fc-dsc">Full day, delayed opening, and half day — new for 2026&ndash;27.</div><span class="fc-tag" style="background:rgba(255,255,255,0.08);color:#C7C9D1">New this year</span></div>
  </div>
@@ -1214,7 +1215,7 @@ img{max-width:100%;display:block;}
  <div class="cs-ttl">Event Sign-Ups</div>
  <p style="font-size:13px;color:var(--muted);margin-bottom:18px;line-height:1.6">Register for school events right here in Student Life — no trip to the Main Office needed. Sign-ups open when each event is announced.</p>
  <div class="flr" style="opacity:0.5;cursor:default"><div><div class="flr-t">Upcoming event sign-ups</div><div class="flr-d">Sign-ups posted here when available</div></div><div class="flr-arr" style="font-size:10px">TBA</div></div>
- <div class="flr" onclick="ssub(document.querySelector('#s-subnav .sn:nth-child(7)'),'s-botc')"><div><div class="flr-t">Battle of the Classes</div><div class="flr-d">View class sign-ups &amp; payment info</div></div><div class="flr-arr">→</div></div>
+ <div class="flr" onclick="ssub(document.querySelector('#s-subnav .sn:nth-child(8)'),'s-botc')"><div><div class="flr-t">Battle of the Classes</div><div class="flr-d">View class sign-ups &amp; payment info</div></div><div class="flr-arr">→</div></div>
  <div class="flr" style="opacity:0.75;cursor:default"><div><div class="flr-t">Senior events</div><div class="flr-d">Senior tailgate, awards night, parking passes</div></div></div>
  </div>
  </div>
@@ -1246,6 +1247,21 @@ img{max-width:100%;display:block;}
  <div><strong style="color:#fff">What do I get?</strong><br>Leadership experience, a line on college applications, and the chance to actually change things at OBHS.</div>
  </div>
  </div>
+ </div>
+ </div>
+
+ <div id="s-afjrotc" class="subbody" style="display:none">
+ <div class="cs" style="margin-bottom:18px;">
+ <div class="cs-ttl">AFJROTC &mdash; Unit NJ-20002</div>
+ <p style="font-size:13px;color:var(--muted);line-height:1.7;margin-bottom:16px;">Air Force Junior ROTC at Old Bridge High School &mdash; a four-year program built around academics, drill, physical fitness, and leadership. <em>Aim High &middot; Fly &middot; Fight &middot; Win.</em></p>
+ <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-bottom:18px;">
+ <div style="border:1px solid var(--line);border-radius:12px;padding:12px 14px;"><div style="font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--purple-glow);margin-bottom:4px;">Program</div><div style="font-size:12.5px;color:var(--muted);line-height:1.5;">Course details, the Cadet Leadership Course, and college &amp; career benefits.</div></div>
+ <div style="border:1px solid var(--line);border-radius:12px;padding:12px 14px;"><div style="font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--purple-glow);margin-bottom:4px;">Uniform</div><div style="font-size:12.5px;color:var(--muted);line-height:1.5;">Uniform standards and weekly inspection expectations.</div></div>
+ <div style="border:1px solid var(--line);border-radius:12px;padding:12px 14px;"><div style="font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--purple-glow);margin-bottom:4px;">Staff &amp; Cadets</div><div style="font-size:12.5px;color:var(--muted);line-height:1.5;">Meet the instructors and the cadet chain of command.</div></div>
+ <div style="border:1px solid var(--line);border-radius:12px;padding:12px 14px;"><div style="font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--purple-glow);margin-bottom:4px;">Pictures &amp; Calendar</div><div style="font-size:12.5px;color:var(--muted);line-height:1.5;">Unit photos plus upcoming and past events.</div></div>
+ </div>
+ <a href="https://unit-20002-flightline.lovable.app" target="_blank" rel="noopener noreferrer" style="display:inline-block;background:var(--purple-glow);color:#fff;font-weight:600;font-size:14px;padding:12px 22px;border-radius:10px;text-decoration:none;">Visit the AFJROTC Website &rarr;</a>
+ <div style="font-size:11.5px;color:var(--muted);margin-top:10px;">Opens in a new tab.</div>
  </div>
  </div>
 
@@ -2763,7 +2779,7 @@ async function chLoadClubs() {
 
 
 // Updated ssub/fsub that trigger chLoadClubs when clubs tab is selected
-const sPages = ['s-overview','s-clubs','s-classes','s-events','s-service','s-botc','s-spirit','s-committees','s-collegecareer'];
+const sPages = ['s-overview','s-clubs','s-classes','s-events','s-service','s-botc','s-spirit','s-committees','s-collegecareer','s-afjrotc'];
 const fPages = ['f-overview','f-forms','f-departure','f-clubs','f-events','f-helpdesk','f-docs'];
 
 function ssub(btn, id) {
