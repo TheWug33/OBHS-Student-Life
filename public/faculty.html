@@ -1585,7 +1585,7 @@ function openCal(){
  <div style="font-size:11px;color:var(--faint);margin-top:2px;">${r.TIME||''}${r.LOCATION?' · '+r.LOCATION:''}</div>
  </div>
  ${r.ROSTER_URL && r.ROSTER_URL.startsWith('http') ?
- `<a href="${r.ROSTER_URL}" target="_blank" style="font-size:10px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--silver);opacity:.65;white-space:nowrap;text-decoration:none;border:1px solid var(--line);border-radius:6px;padding:5px 10px;transition:opacity .2s" onmouseover="this.style.opacity=1" onmouseout="this.style.opacity=0.65">Roster →</a>`
+ `<a href="${fullFileUrl(r.ROSTER_URL)}" target="_blank" style="font-size:10px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--silver);opacity:.65;white-space:nowrap;text-decoration:none;border:1px solid var(--line);border-radius:6px;padding:5px 10px;transition:opacity .2s" onmouseover="this.style.opacity=1" onmouseout="this.style.opacity=0.65">Roster →</a>`
  : ''}
  </div>
  `).join('');
@@ -1882,7 +1882,7 @@ function renderEv(rows){
  <div class="ev-s">${r.TIME||''}${r.LOCATION?' · '+r.LOCATION:''}</div>
  </div>
  ${r.ROSTER_URL && r.ROSTER_URL.startsWith('http') ?
- `<a href="${r.ROSTER_URL}" target="_blank" style="font-size:10px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--silver);opacity:0.65;white-space:nowrap;text-decoration:none;align-self:center;transition:opacity .2s" onmouseover="this.style.opacity=1" onmouseout="this.style.opacity=0.65">Roster →</a>`
+ `<a href="${fullFileUrl(r.ROSTER_URL)}" target="_blank" style="font-size:10px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--silver);opacity:0.65;white-space:nowrap;text-decoration:none;align-self:center;transition:opacity .2s" onmouseover="this.style.opacity=1" onmouseout="this.style.opacity=0.65">Roster →</a>`
  : ''}
  </div>
  `).join('');
@@ -3363,7 +3363,7 @@ function ftRow(r) {
  if (r.DESTINATION) metaParts.push(r.DESTINATION);
  if (r.TEACHER) metaParts.push(r.TEACHER);
  const rosterLink = (r.ROSTER_URL || '').trim().startsWith('http')
- ? `<a href="${r.ROSTER_URL}" target="_blank" style="font-size:12px;color:var(--purple-glow);text-decoration:underline;margin-top:3px;display:inline-block;">View Roster</a>`
+ ? `<a href="${fullFileUrl(r.ROSTER_URL)}" target="_blank" style="font-size:12px;color:var(--purple-glow);text-decoration:underline;margin-top:3px;display:inline-block;">View Roster</a>`
  : '';
  return `<div class="ev" style="padding:12px 0;"><div style="flex:1"><div class="ev-t" style="font-size:14px">${r.GROUP}</div><div class="ev-s" style="font-size:12px">${metaParts.join(' \u00b7 ')}</div>${r.DESCRIPTION ? '<div style="font-size:12px;color:var(--faint);margin-top:2px">' + r.DESCRIPTION + '</div>' : ''}${rosterLink}</div></div>`;
 }

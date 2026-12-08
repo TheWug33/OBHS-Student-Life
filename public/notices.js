@@ -104,6 +104,18 @@ function noticesImageUrl(raw) {
   return '';
 }
 
+// Roster/file links: uploads are stored as Drive files, and some link
+// styles (lh3.googleusercontent.com/d/ID, uc?export=view, thumbnail) show
+// only page 1 of a multi-page PDF. The Drive viewer link shows every page.
+// Anything that isn't a recognizable Drive link is returned unchanged.
+function fullFileUrl(raw) {
+  const s = (raw || '').trim();
+  const m = s.match(/lh3\.googleusercontent\.com\/d\/([\w-]+)/) ||
+            s.match(/drive\.google\.com\/file\/d\/([\w-]+)/) ||
+            s.match(/drive\.google\.com\/(?:open|uc|thumbnail)\?(?:.*&)?id=([\w-]+)/);
+  return m ? 'https://drive.google.com/file/d/' + m[1] + '/view' : s;
+}
+
 function noticesEscape(s) {
   return (s || '').toString().replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 }
@@ -148,5 +160,5 @@ async function noticesFetch() {
 }
 
 if (typeof module !== 'undefined') {
-  module.exports = { noticesParseCSVRows, noticesParse, noticesParseDate, noticesPlacements, noticesImageUrl, noticesActive, noticesMessageHtml };
+  module.exports = { fullFileUrl, noticesParseCSVRows, noticesParse, noticesParseDate, noticesPlacements, noticesImageUrl, noticesActive, noticesMessageHtml };
 }
